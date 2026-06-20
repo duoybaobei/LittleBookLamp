@@ -1,0 +1,843 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		21717DFE04694C1E848916ED /* LittleBookLampCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		287EA572A0E18783CF1B03CB /* LittleBookLampCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */; };
+		2AA49CF7CFA9C2060E6EC51A /* SpeechContracts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7566176E1BD55692AE08B13 /* SpeechContracts.swift */; };
+		2D032D842FE4E151FA5D78E6 /* ParentSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 070BE402B1635328664C9D60 /* ParentSetupView.swift */; };
+		36A7EAA29DE923A6FEAB9B72 /* GrowthRecordTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47626BAB3B501E9CD5FA7BF2 /* GrowthRecordTests.swift */; };
+		411133BAF008F7F94ECBFA61 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61DAA3206578EBC1CF0B84C /* AppTheme.swift */; };
+		4A90F3E0EBD08BA5C6BFC201 /* CurriculumRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF78B67904B6EA971EB0E922 /* CurriculumRepository.swift */; };
+		4B27A34168B7EA7D8CD0E064 /* ChildHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67922F0C97123D46F31DF0D /* ChildHomeView.swift */; };
+		650067EEC9ACDE6B04BD025F /* LittleBookLampCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7066563B563F38239308C490 /* ProfilePersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C844B7D0C8827A9B334535C4 /* ProfilePersistenceTests.swift */; };
+		768EA793720587F9431BE56F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59A68DA04FBD8D5FE731E5B0 /* RootView.swift */; };
+		872E975F3640D0B36F7F062B /* LittleBookLampApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31ED98932FB1E95CC003EFF6 /* LittleBookLampApp.swift */; };
+		89E5D0F114CAE06402D76483 /* kindergarten_zh.json in Resources */ = {isa = PBXBuildFile; fileRef = 5E916A895D6D2904FB990E69 /* kindergarten_zh.json */; };
+		B82405AF94C333D11DACA032 /* LearningModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BD9EBAEC477DB18A9ACF21 /* LearningModels.swift */; };
+		C96536BD35E072341BFB5BF6 /* LittleBookLampUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 518ED6BE85B2449CB15BF9B4 /* LittleBookLampUITests.swift */; };
+		CAEF51C52E181339DF8F1F0D /* PracticeFeedbackEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EA08BCAAF2D6C4D8088D4C /* PracticeFeedbackEngineTests.swift */; };
+		CC00D0F124ABBEBF58EC07FD /* PracticeFeedbackEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D039151F0BC709854BBBEC64 /* PracticeFeedbackEngine.swift */; };
+		CEF9C54A0B6D7A37EF2DD307 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2D878D0B8D932B84468EB4D2 /* PrivacyInfo.xcprivacy */; };
+		D95018C547A44D036437CD8D /* LittleBookLampCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */; };
+		E7D79A2665B8E34AFA8446E3 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBDC70C28A829FC33C75E82B /* AppModel.swift */; };
+		E86A0157B901D83600079A9F /* CurriculumRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B13EA9A774B24621C26035 /* CurriculumRepositoryTests.swift */; };
+		EEF84A036D202F99ADEA8AA2 /* ParentDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D488D4AC6EC9B0FA69670FF9 /* ParentDashboardView.swift */; };
+		F62AE7F9F75E213C5ACB48AF /* SystemSpeechServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E616A163ECD329FD0DA1AD8 /* SystemSpeechServices.swift */; };
+		F65E58027C6649A316AE5531 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA354DDC5DD032361903F81D /* Assets.xcassets */; };
+		FA38867CA633A254CD218A1D /* GrowthRecordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11194DF029E25A37F745FF87 /* GrowthRecordStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		058C76350BFF5E4700D5D204 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C884AA1362E47B9E80E5F62 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4EEB16E40DE937284B25111F;
+			remoteInfo = LittleBookLampCore;
+		};
+		BA3642B13933400A6C4D2534 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C884AA1362E47B9E80E5F62 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4EEB16E40DE937284B25111F;
+			remoteInfo = LittleBookLampCore;
+		};
+		D69F18DB63024DB204A827B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C884AA1362E47B9E80E5F62 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDEAD5102D11B29B3916E547;
+			remoteInfo = LittleBookLamp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C48F3BE97620A2605A90D71B /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				21717DFE04694C1E848916ED /* LittleBookLampCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFCDFD7E0DBAFFF71AB3C5EE /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				650067EEC9ACDE6B04BD025F /* LittleBookLampCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000ECBE3E7ADF7FEE2FAA293 /* LittleBookLamp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LittleBookLamp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		070BE402B1635328664C9D60 /* ParentSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentSetupView.swift; sourceTree = "<group>"; };
+		0E616A163ECD329FD0DA1AD8 /* SystemSpeechServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemSpeechServices.swift; sourceTree = "<group>"; };
+		11194DF029E25A37F745FF87 /* GrowthRecordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthRecordStore.swift; sourceTree = "<group>"; };
+		2D878D0B8D932B84468EB4D2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		31ED98932FB1E95CC003EFF6 /* LittleBookLampApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LittleBookLampApp.swift; sourceTree = "<group>"; };
+		47626BAB3B501E9CD5FA7BF2 /* GrowthRecordTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthRecordTests.swift; sourceTree = "<group>"; };
+		518ED6BE85B2449CB15BF9B4 /* LittleBookLampUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LittleBookLampUITests.swift; sourceTree = "<group>"; };
+		593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = LittleBookLampCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		59A68DA04FBD8D5FE731E5B0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		5E916A895D6D2904FB990E69 /* kindergarten_zh.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kindergarten_zh.json; sourceTree = "<group>"; };
+		607F6F9B6C83731E952F11A8 /* LittleBookLampUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LittleBookLampUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7970A603DD76860F6F56C6E5 /* LittleBookLampTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LittleBookLampTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84B13EA9A774B24621C26035 /* CurriculumRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumRepositoryTests.swift; sourceTree = "<group>"; };
+		A0255D656333D40AD7239026 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A61DAA3206578EBC1CF0B84C /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B3BD9EBAEC477DB18A9ACF21 /* LearningModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningModels.swift; sourceTree = "<group>"; };
+		BBDC70C28A829FC33C75E82B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		C844B7D0C8827A9B334535C4 /* ProfilePersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePersistenceTests.swift; sourceTree = "<group>"; };
+		D039151F0BC709854BBBEC64 /* PracticeFeedbackEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeFeedbackEngine.swift; sourceTree = "<group>"; };
+		D488D4AC6EC9B0FA69670FF9 /* ParentDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentDashboardView.swift; sourceTree = "<group>"; };
+		D7566176E1BD55692AE08B13 /* SpeechContracts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechContracts.swift; sourceTree = "<group>"; };
+		E67922F0C97123D46F31DF0D /* ChildHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChildHomeView.swift; sourceTree = "<group>"; };
+		E6EA08BCAAF2D6C4D8088D4C /* PracticeFeedbackEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeFeedbackEngineTests.swift; sourceTree = "<group>"; };
+		EA354DDC5DD032361903F81D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF78B67904B6EA971EB0E922 /* CurriculumRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumRepository.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7FFB588DA0EEB24D0E9EBAB4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D95018C547A44D036437CD8D /* LittleBookLampCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB11995BD4CE037E1013879 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				287EA572A0E18783CF1B03CB /* LittleBookLampCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		166BF9F957D970EDFAC9A9BE /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				B3BD9EBAEC477DB18A9ACF21 /* LearningModels.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		172E6318F7E85F0CBB80ED4B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0E616A163ECD329FD0DA1AD8 /* SystemSpeechServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1DE5BC01D60955146F365531 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				EA354DDC5DD032361903F81D /* Assets.xcassets */,
+				2D878D0B8D932B84468EB4D2 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4B90EFA49F31ABEE522531CD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000ECBE3E7ADF7FEE2FAA293 /* LittleBookLamp.app */,
+				593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */,
+				7970A603DD76860F6F56C6E5 /* LittleBookLampTests.xctest */,
+				607F6F9B6C83731E952F11A8 /* LittleBookLampUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5F66130058C7E0DBB82AA937 = {
+			isa = PBXGroup;
+			children = (
+				8F6D4E05E2271E3FAF863859 /* LittleBookLampApp */,
+				E5D07B3FE72DAEE72143C9FD /* LittleBookLampCore */,
+				6573D234746C2CE92CDFA31F /* LittleBookLampResources */,
+				90B4C9A03BA872E8FF170189 /* LittleBookLampTests */,
+				6930D190AF54F0CE0067B800 /* LittleBookLampUITests */,
+				1DE5BC01D60955146F365531 /* Sources */,
+				4B90EFA49F31ABEE522531CD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6573D234746C2CE92CDFA31F /* LittleBookLampResources */ = {
+			isa = PBXGroup;
+			children = (
+				D7D1605CCC49DC9D722F78FA /* Curriculum */,
+			);
+			name = LittleBookLampResources;
+			path = Sources/LittleBookLampResources;
+			sourceTree = "<group>";
+		};
+		6930D190AF54F0CE0067B800 /* LittleBookLampUITests */ = {
+			isa = PBXGroup;
+			children = (
+				518ED6BE85B2449CB15BF9B4 /* LittleBookLampUITests.swift */,
+			);
+			name = LittleBookLampUITests;
+			path = Tests/LittleBookLampUITests;
+			sourceTree = "<group>";
+		};
+		738027F71851CBEAC37B294B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FF78B67904B6EA971EB0E922 /* CurriculumRepository.swift */,
+				11194DF029E25A37F745FF87 /* GrowthRecordStore.swift */,
+				D039151F0BC709854BBBEC64 /* PracticeFeedbackEngine.swift */,
+				D7566176E1BD55692AE08B13 /* SpeechContracts.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8F6D4E05E2271E3FAF863859 /* LittleBookLampApp */ = {
+			isa = PBXGroup;
+			children = (
+				A0255D656333D40AD7239026 /* Info.plist */,
+				B02591EFD3365B7FA0BA5389 /* App */,
+				172E6318F7E85F0CBB80ED4B /* Services */,
+				E603AE11C74D722698D5CBA5 /* UI */,
+			);
+			name = LittleBookLampApp;
+			path = Sources/LittleBookLampApp;
+			sourceTree = "<group>";
+		};
+		90B4C9A03BA872E8FF170189 /* LittleBookLampTests */ = {
+			isa = PBXGroup;
+			children = (
+				84B13EA9A774B24621C26035 /* CurriculumRepositoryTests.swift */,
+				47626BAB3B501E9CD5FA7BF2 /* GrowthRecordTests.swift */,
+				E6EA08BCAAF2D6C4D8088D4C /* PracticeFeedbackEngineTests.swift */,
+				C844B7D0C8827A9B334535C4 /* ProfilePersistenceTests.swift */,
+			);
+			name = LittleBookLampTests;
+			path = Tests/LittleBookLampTests;
+			sourceTree = "<group>";
+		};
+		B02591EFD3365B7FA0BA5389 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BBDC70C28A829FC33C75E82B /* AppModel.swift */,
+				A61DAA3206578EBC1CF0B84C /* AppTheme.swift */,
+				31ED98932FB1E95CC003EFF6 /* LittleBookLampApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D7D1605CCC49DC9D722F78FA /* Curriculum */ = {
+			isa = PBXGroup;
+			children = (
+				5E916A895D6D2904FB990E69 /* kindergarten_zh.json */,
+			);
+			path = Curriculum;
+			sourceTree = "<group>";
+		};
+		E5D07B3FE72DAEE72143C9FD /* LittleBookLampCore */ = {
+			isa = PBXGroup;
+			children = (
+				166BF9F957D970EDFAC9A9BE /* Domain */,
+				738027F71851CBEAC37B294B /* Services */,
+			);
+			name = LittleBookLampCore;
+			path = Sources/LittleBookLampCore;
+			sourceTree = "<group>";
+		};
+		E603AE11C74D722698D5CBA5 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				E67922F0C97123D46F31DF0D /* ChildHomeView.swift */,
+				D488D4AC6EC9B0FA69670FF9 /* ParentDashboardView.swift */,
+				070BE402B1635328664C9D60 /* ParentSetupView.swift */,
+				59A68DA04FBD8D5FE731E5B0 /* RootView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4EEB16E40DE937284B25111F /* LittleBookLampCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42993A9D4B76726B4C2B5B09 /* Build configuration list for PBXNativeTarget "LittleBookLampCore" */;
+			buildPhases = (
+				4619064252F02B38CDDEFACF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LittleBookLampCore;
+			packageProductDependencies = (
+			);
+			productName = LittleBookLampCore;
+			productReference = 593F24C0DE7D12A2D0E12017 /* LittleBookLampCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		9004E37B9E873CC519F40BA5 /* LittleBookLampTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7181299A932AA8AEC28EE58 /* Build configuration list for PBXNativeTarget "LittleBookLampTests" */;
+			buildPhases = (
+				D7665BE19F559B9E4ED4012F /* Sources */,
+				DCB11995BD4CE037E1013879 /* Frameworks */,
+				DFCDFD7E0DBAFFF71AB3C5EE /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51D40A77D0178754C0DE0756 /* PBXTargetDependency */,
+			);
+			name = LittleBookLampTests;
+			packageProductDependencies = (
+			);
+			productName = LittleBookLampTests;
+			productReference = 7970A603DD76860F6F56C6E5 /* LittleBookLampTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A9F51F1A4CCF1B32A89338DA /* LittleBookLampUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2AFB1338B64DD6A57C54849 /* Build configuration list for PBXNativeTarget "LittleBookLampUITests" */;
+			buildPhases = (
+				CA4F9006990049F986FF0F93 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55AD8D8DA2733FB40CB829F3 /* PBXTargetDependency */,
+			);
+			name = LittleBookLampUITests;
+			packageProductDependencies = (
+			);
+			productName = LittleBookLampUITests;
+			productReference = 607F6F9B6C83731E952F11A8 /* LittleBookLampUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		EDEAD5102D11B29B3916E547 /* LittleBookLamp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8FB58B89B51114948B26731 /* Build configuration list for PBXNativeTarget "LittleBookLamp" */;
+			buildPhases = (
+				A87B661B35E0D87A5B7E150E /* Sources */,
+				BCA5EEBFD8CE5A923B7FC6AF /* Resources */,
+				7FFB588DA0EEB24D0E9EBAB4 /* Frameworks */,
+				C48F3BE97620A2605A90D71B /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9D0BAA329E9ECE975646E646 /* PBXTargetDependency */,
+			);
+			name = LittleBookLamp;
+			packageProductDependencies = (
+			);
+			productName = LittleBookLamp;
+			productReference = 000ECBE3E7ADF7FEE2FAA293 /* LittleBookLamp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2C884AA1362E47B9E80E5F62 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A9F51F1A4CCF1B32A89338DA = {
+						TestTargetID = EDEAD5102D11B29B3916E547;
+					};
+					EDEAD5102D11B29B3916E547 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AA7ED8F746CCFCECB44673DC /* Build configuration list for PBXProject "LittleBookLamp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5F66130058C7E0DBB82AA937;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4B90EFA49F31ABEE522531CD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EDEAD5102D11B29B3916E547 /* LittleBookLamp */,
+				4EEB16E40DE937284B25111F /* LittleBookLampCore */,
+				9004E37B9E873CC519F40BA5 /* LittleBookLampTests */,
+				A9F51F1A4CCF1B32A89338DA /* LittleBookLampUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BCA5EEBFD8CE5A923B7FC6AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F65E58027C6649A316AE5531 /* Assets.xcassets in Resources */,
+				CEF9C54A0B6D7A37EF2DD307 /* PrivacyInfo.xcprivacy in Resources */,
+				89E5D0F114CAE06402D76483 /* kindergarten_zh.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4619064252F02B38CDDEFACF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A90F3E0EBD08BA5C6BFC201 /* CurriculumRepository.swift in Sources */,
+				FA38867CA633A254CD218A1D /* GrowthRecordStore.swift in Sources */,
+				B82405AF94C333D11DACA032 /* LearningModels.swift in Sources */,
+				CC00D0F124ABBEBF58EC07FD /* PracticeFeedbackEngine.swift in Sources */,
+				2AA49CF7CFA9C2060E6EC51A /* SpeechContracts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A87B661B35E0D87A5B7E150E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7D79A2665B8E34AFA8446E3 /* AppModel.swift in Sources */,
+				411133BAF008F7F94ECBFA61 /* AppTheme.swift in Sources */,
+				4B27A34168B7EA7D8CD0E064 /* ChildHomeView.swift in Sources */,
+				872E975F3640D0B36F7F062B /* LittleBookLampApp.swift in Sources */,
+				EEF84A036D202F99ADEA8AA2 /* ParentDashboardView.swift in Sources */,
+				2D032D842FE4E151FA5D78E6 /* ParentSetupView.swift in Sources */,
+				768EA793720587F9431BE56F /* RootView.swift in Sources */,
+				F62AE7F9F75E213C5ACB48AF /* SystemSpeechServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4F9006990049F986FF0F93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C96536BD35E072341BFB5BF6 /* LittleBookLampUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7665BE19F559B9E4ED4012F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E86A0157B901D83600079A9F /* CurriculumRepositoryTests.swift in Sources */,
+				36A7EAA29DE923A6FEAB9B72 /* GrowthRecordTests.swift in Sources */,
+				CAEF51C52E181339DF8F1F0D /* PracticeFeedbackEngineTests.swift in Sources */,
+				7066563B563F38239308C490 /* ProfilePersistenceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		51D40A77D0178754C0DE0756 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4EEB16E40DE937284B25111F /* LittleBookLampCore */;
+			targetProxy = BA3642B13933400A6C4D2534 /* PBXContainerItemProxy */;
+		};
+		55AD8D8DA2733FB40CB829F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDEAD5102D11B29B3916E547 /* LittleBookLamp */;
+			targetProxy = D69F18DB63024DB204A827B6 /* PBXContainerItemProxy */;
+		};
+		9D0BAA329E9ECE975646E646 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4EEB16E40DE937284B25111F /* LittleBookLampCore */;
+			targetProxy = 058C76350BFF5E4700D5D204 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0012FB34A946A98FC96C589B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.uitests;
+				PRODUCT_MODULE_NAME = LittleBookLampUITests;
+				PRODUCT_NAME = LittleBookLampUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = LittleBookLamp;
+			};
+			name = Debug;
+		};
+		019A00DE599D5298A6A19812 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.tests;
+				PRODUCT_MODULE_NAME = LittleBookLampTests;
+				PRODUCT_NAME = LittleBookLampTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "";
+			};
+			name = Release;
+		};
+		1384B26A2AED4C8024C01F32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				INFOPLIST_FILE = Sources/LittleBookLampApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "小书灯";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp;
+				PRODUCT_MODULE_NAME = LittleBookLamp;
+				PRODUCT_NAME = LittleBookLamp;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		196101E2944288ACBC5E052B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		221351E96BF2F9BE28680D16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.core;
+				PRODUCT_MODULE_NAME = LittleBookLampCore;
+				PRODUCT_NAME = LittleBookLampCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		2B5D543E3119073B758EAC19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.core;
+				PRODUCT_MODULE_NAME = LittleBookLampCore;
+				PRODUCT_NAME = LittleBookLampCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		3F7A221A5B9433931104D0A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				INFOPLIST_FILE = Sources/LittleBookLampApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "小书灯";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp;
+				PRODUCT_MODULE_NAME = LittleBookLamp;
+				PRODUCT_NAME = LittleBookLamp;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C00063D7A05375E84E2F1FD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.uitests;
+				PRODUCT_MODULE_NAME = LittleBookLampUITests;
+				PRODUCT_NAME = LittleBookLampUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = LittleBookLamp;
+			};
+			name = Release;
+		};
+		C42EFB6EDFA68F7FEE0AF324 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EAEBE0B82F1CCC8FACE0C4D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.duoybaobei.littlebooklamp.tests;
+				PRODUCT_MODULE_NAME = LittleBookLampTests;
+				PRODUCT_NAME = LittleBookLampTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		42993A9D4B76726B4C2B5B09 /* Build configuration list for PBXNativeTarget "LittleBookLampCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				221351E96BF2F9BE28680D16 /* Debug */,
+				2B5D543E3119073B758EAC19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A7181299A932AA8AEC28EE58 /* Build configuration list for PBXNativeTarget "LittleBookLampTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EAEBE0B82F1CCC8FACE0C4D7 /* Debug */,
+				019A00DE599D5298A6A19812 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A8FB58B89B51114948B26731 /* Build configuration list for PBXNativeTarget "LittleBookLamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1384B26A2AED4C8024C01F32 /* Debug */,
+				3F7A221A5B9433931104D0A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA7ED8F746CCFCECB44673DC /* Build configuration list for PBXProject "LittleBookLamp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				196101E2944288ACBC5E052B /* Debug */,
+				C42EFB6EDFA68F7FEE0AF324 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B2AFB1338B64DD6A57C54849 /* Build configuration list for PBXNativeTarget "LittleBookLampUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0012FB34A946A98FC96C589B /* Debug */,
+				C00063D7A05375E84E2F1FD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2C884AA1362E47B9E80E5F62 /* Project object */;
+}

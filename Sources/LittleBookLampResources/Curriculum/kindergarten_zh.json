@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "kg-picturebook-little-lamp-001",
+      "title": "小灯和小书",
+      "ageBand": "幼儿园小班",
+      "theme": "绘本陪读",
+      "summary": "一个关于小灯、图书和睡前阅读的小故事。",
+      "storyText": "晚上，小灯亮起来。小书轻轻打开。妈妈说，我们读一页。宝贝说，我也来读一句。小灯笑了，小书也笑了。",
+      "readAloudPrompts": [
+        {
+          "id": "prompt-001",
+          "text": "小灯亮起来。",
+          "focusWords": ["小灯", "亮"]
+        },
+        {
+          "id": "prompt-002",
+          "text": "小书轻轻打开。",
+          "focusWords": ["小书", "打开"]
+        },
+        {
+          "id": "prompt-003",
+          "text": "我也来读一句。",
+          "focusWords": ["我", "读"]
+        }
+      ],
+      "vocabulary": ["小灯", "小书", "打开", "读"],
+      "badgeTitle": "小小朗读星"
+    },
+    {
+      "id": "kg-numbers-shapes-001",
+      "title": "圆圆去散步",
+      "ageBand": "幼儿园小班",
+      "theme": "数字颜色形状",
+      "summary": "认识圆形、红色和数字一二三。",
+      "storyText": "圆圆是一个红色的小圆。它走一步，看见一朵花。它走两步，看见两片叶子。它走三步，回到温暖的家。",
+      "readAloudPrompts": [
+        {
+          "id": "prompt-101",
+          "text": "圆圆是红色的小圆。",
+          "focusWords": ["圆", "红色"]
+        },
+        {
+          "id": "prompt-102",
+          "text": "它走一步。",
+          "focusWords": ["一", "一步"]
+        },
+        {
+          "id": "prompt-103",
+          "text": "它回到温暖的家。",
+          "focusWords": ["家", "温暖"]
+        }
+      ],
+      "vocabulary": ["圆", "红色", "一", "二", "三"],
+      "badgeTitle": "形状发现星"
+    },
+    {
+      "id": "kg-english-hello-001",
+      "title": "Hello 小熊",
+      "ageBand": "幼儿园小班",
+      "theme": "英语单词",
+      "summary": "用一个短故事认识 hello 和 bear。",
+      "storyText": "早上，小熊醒来了。它挥挥手说，hello。小鸟也说，hello bear。小熊开心地笑了。",
+      "readAloudPrompts": [
+        {
+          "id": "prompt-201",
+          "text": "hello",
+          "focusWords": ["hello"]
+        },
+        {
+          "id": "prompt-202",
+          "text": "hello bear",
+          "focusWords": ["hello", "bear"]
+        }
+      ],
+      "vocabulary": ["hello", "bear", "小熊"],
+      "badgeTitle": "英语问候星"
+    }
+  ]
+}
+

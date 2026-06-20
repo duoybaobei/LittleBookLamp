@@ -1,0 +1,117 @@
+name: LittleBookLamp
+options:
+  bundleIdPrefix: com.duoybaobei
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "26.0"
+  generateEmptyDirectories: true
+
+configs:
+  Debug: debug
+  Release: release
+
+schemes:
+  LittleBookLamp:
+    build:
+      targets:
+        LittleBookLamp: all
+        LittleBookLampTests: [test]
+        LittleBookLampUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - LittleBookLampTests
+        - LittleBookLampUITests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
+
+targets:
+  LittleBookLampCore:
+    type: framework
+    platform: iOS
+    sources:
+      - path: Sources/LittleBookLampCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.duoybaobei.littlebooklamp.core
+        PRODUCT_NAME: LittleBookLampCore
+        PRODUCT_MODULE_NAME: LittleBookLampCore
+        SWIFT_VERSION: "6"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        GENERATE_INFOPLIST_FILE: YES
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
+
+  LittleBookLamp:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/LittleBookLampApp
+      - path: Sources/LittleBookLampResources
+        buildPhase: resources
+      - path: Sources/Assets.xcassets
+        buildPhase: resources
+      - path: Sources/PrivacyInfo.xcprivacy
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.duoybaobei.littlebooklamp
+        PRODUCT_NAME: LittleBookLamp
+        PRODUCT_MODULE_NAME: LittleBookLamp
+        INFOPLIST_FILE: Sources/LittleBookLampApp/Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: 小书灯
+        DEVELOPMENT_LANGUAGE: zh-Hans
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "6"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: LittleBookLampCore
+
+  LittleBookLampTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests/LittleBookLampTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.duoybaobei.littlebooklamp.tests
+        PRODUCT_NAME: LittleBookLampTests
+        PRODUCT_MODULE_NAME: LittleBookLampTests
+        TEST_HOST: ""
+        SWIFT_VERSION: "6"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        GENERATE_INFOPLIST_FILE: YES
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: LittleBookLampCore
+
+  LittleBookLampUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: Tests/LittleBookLampUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.duoybaobei.littlebooklamp.uitests
+        PRODUCT_NAME: LittleBookLampUITests
+        PRODUCT_MODULE_NAME: LittleBookLampUITests
+        TEST_TARGET_NAME: LittleBookLamp
+        SWIFT_VERSION: "6"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        GENERATE_INFOPLIST_FILE: YES
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: LittleBookLamp
